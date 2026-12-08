@@ -10,6 +10,15 @@
 
 - Ávila Santamaría Héctor Ahmed
 - Romero León Lucero Guadalupe
+## Capturas
+
+| Datos | Resultados |
+|---|---|
+| <img src="capturas/caso2_datos.jpeg" width="260"> | <img src="capturas/caso2_resultados.jpeg" width="260"> |
+
+## Video de evidencia
+
+https://youtube.com/shorts/V-YUkCpoobA?feature=share
 
 ## Descripción
 
